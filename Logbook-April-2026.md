@@ -88,9 +88,10 @@ locked-row UI.
 
 ## Thursday 30th
 
-### graph-browser v1.1.0 (PV)
+### IO Consensus / Leios + graph-browser v1.1.0 (PV)
 
-Pinned to graph-browser v1.1.0 — Solo mode + background sources land in the consumer.
+- Merged [Pilot: enrich io-consensus-leios with full ontology + deep-dive tour #50][50]
+- Pinned to graph-browser v1.1.0 — Solo mode + background sources land in the consumer.
 
 [18]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/18
 [19]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/19
@@ -99,3 +100,4 @@ Pinned to graph-browser v1.1.0 — Solo mode + background sources land in the co
 [27]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/27
 [28]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/28
 [30]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/30
+[50]: https://github.com/lambdasistemi/cardano-knowledge-maps/pull/50
