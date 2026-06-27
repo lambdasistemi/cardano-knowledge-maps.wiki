@@ -1,5 +1,11 @@
 # Logbook — June 2026
 
+> **Week of Jun 8** — Two consolidation moves as the vocabulary migration from May settles:
+> all knowledge-maps graphs were repinned to the canonical `cardano:` IRI from
+> `cardano-ledger-rdf`, and the README was overhauled to accurately document the current
+> repo state including the agent layer. The repo is now correctly positioned as a consumer
+> of the shared vocabulary, not an author of it.
+
 ## Wednesday 10th
 
 ### Pin cardano vocabulary from ledger-rdf (PV)
